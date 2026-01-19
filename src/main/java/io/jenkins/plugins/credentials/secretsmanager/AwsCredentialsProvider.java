@@ -45,7 +45,7 @@ public class AwsCredentialsProvider extends CredentialsProvider {
             try {
                 allCredentials = credentialsSupplier.get();
             } catch (Exception e) {
-                LOG.log(Level.WARNING, "Could not list credentials in Secrets Manager: message=[{0}]", e.getMessage());
+                LOG.log(Level.WARNING, "Could not list credentials in Secrets Manager: message=[{0}]", e);
             }
 
             return allCredentials.stream()
